@@ -1,0 +1,249 @@
+/* =======================
+   FUNDO MAIS VIVO
+======================= */
+body {
+  margin: 0;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: white;
+
+  background: radial-gradient(circle at top, #5a5a5a, #1c1c1c 70%);
+  overflow-x: hidden;
+}
+
+/* leve brilho animado por cima */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(0,255,234,0.08), transparent 60%);
+  animation: pulse 6s infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes pulse {
+  from { opacity: 0.3; transform: scale(1); }
+  to { opacity: 0.6; transform: scale(1.1); }
+}
+
+/* =======================
+   CONTAINER
+======================= */
+.container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =======================
+   TÍTULO PRINCIPAL
+======================= */
+h1 {
+  font-size: 55px;
+  text-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+/* =======================
+   MENU MAIS BONITO
+======================= */
+.menu {
+  margin: 20px 0;
+}
+
+.menu a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+
+  text-decoration: none;
+  color: white;
+
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  transform: scale(1.15);
+  background: rgba(0,255,234,0.3);
+  box-shadow: 0 0 15px rgba(0,255,234,0.5);
+}
+
+/* =======================
+   SCROLL SUAVE
+======================= */
+html {
+  scroll-behavior: smooth;
+}
+
+/* =======================
+   SEÇÕES (CARDS ESPACIAIS)
+======================= */
+section {
+  margin: 40px 0;
+  padding: 25px;
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+
+  transition: 0.4s;
+}
+
+/* destaque quando chega na seção */
+section:target {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(0,255,234,0.6);
+}
+
+/* =======================
+   GALERIAS
+======================= */
+.galeria {
+  margin-top: 15px;
+}
+
+/* imagens mais vivas */
+img {
+  transition: 0.4s;
+  border-radius: 12px;
+}
+
+img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
+
+/* horizontal */
+.horizontal .galeria {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.horizontal img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* vertical */
+.vertical .galeria {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.vertical img {
+  width: 250px;
+  height: 350px;
+}
+
+/* mosaico */
+.mosaico img {
+  width: 200px;
+  margin: 8px;
+}
+
+/* =======================
+   VÍDEO
+======================= */
+.video video {
+  width: 100%;
+  max-width: 750px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: 0.4s;
+}
+
+.video video:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px rgba(0,255,234,0.6);
+}
+
+/* =======================
+   FORM
+======================= */
+form {
+  max-width: 320px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255,255,255,0.15);
+  color: white;
+  outline: none;
+}
+
+/* =======================
+   BOTÃO MODERNO
+======================= */
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(45deg, #ffffff, #bdbdbd);
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px white;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+
+label{
+font-size: 30px;
+color: white;
+}
+
+option{
+  font-size: 20px;
+  color: black;
+
+}
+
+
+
+select{
+  width: 150px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 20px;
+
+  background: rgba(255,255,255,0.15);
+  color: white;
+  outline: none;
+
+}

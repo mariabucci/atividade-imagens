@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Planetas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Planetas</h1>
+
+  <!-- MENU (substitui o select com comportamento possível só com CSS/HTML) -->
+  <div class="menu">
+    <a href="#mercurio">Mercúrio</a>
+    <a href="#saturno">Saturno</a>
+    <a href="#jupiter">Júpiter</a>
+  </div>
+
+  <!-- FORM -->
+  <section class="formulario">
+    <h2>Formulário</h2>
+
+    <form>
+      <input type="text" placeholder="Nome">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Mensagem"></textarea>
+      <button>Enviar</button>
+    </form>
+  </section>
+
+  <!-- MERCÚRIO -->
+  <section class="horizontal" id="mercurio">
+    <h2>Mercúrio</h2>
+    <div class="galeria">
+      <img src="img/mercurio.jpg">
+      <img src="img/mercuio2.jpg">
+      <img src="img/mercurioo.jpg">
+    </div>
+  </section>
+
+  <!-- SATURNO -->
+  <section class="vertical" id="saturno">
+    <h2>Saturno</h2>
+    <div class="galeria">
+      <img src="img/saturno.jpg">
+      <img src="img/Saturn in Space.jpg">
+      <img src="img/satur.jpg">
+    </div>
+  </section>
+
+  <!-- JÚPITER -->
+  <section class="mosaico" id="jupiter">
+    <h2>Júpiter</h2>
+    <img src="img/jupiter.jpg">
+    <img src="img/jupiter2.jpg">
+    <img src="img/jupiter3.jpg">
+  </section>
+
+  <!-- VÍDEO -->
+  <section class="video">
+    <h2>Vídeo</h2>
+    <video controls width="640" height="360">
+  <source src="video/videoplayback (1).mp4" type="video/mp4">
+  <source src="video/video.mp4" type="video/mp4">
+
+  
+</video>
+   <source src="video/video.mp4" type="video/mp4">
+
+
+  </section>
+
+  <label for="planetas">Seu planeta preferido</label> 
+  <select id="planetas" name="planetas">
+     <option value="planeta1">Mercúrio</option>
+      <option value="planeta2">Saturno</option>
+     <option value="planeta3">Júpiter</option> 
+     <option value="planeta4">Netuno</option>
+     <option value="planeta5">Urano</option>
+     <option value="planeta6">Marte</option>
+     <option value="planeta7">Vênus</option>
+     <option value="planeta8">Terra</option>
+     
+
+    </select> 
+  </div>
+     
+
+</div>
+
+<footer>
+  <p>Desenvolvido por <strong>Duda</strong></p>
+</footer>
+
+</body>
+</html>
